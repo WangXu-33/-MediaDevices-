@@ -41,24 +41,3 @@ Build for production:
 ```bash
 npm run build
 ```
-
-## Deployment
-
-The Vite `base` option is set to `./`, so the built app can be deployed under a subdirectory such as `/wangxu/`.
-
-Upload the contents of the `dist` directory to the target web directory:
-
-```text
-/www/wwwroot/wangxu/index.html
-/www/wwwroot/wangxu/assets/
-```
-
-## Browser Notes
-
-Webcam access usually requires one of the following:
-
-- `localhost` during local development.
-- HTTPS for public deployment.
-
-Public HTTP IP addresses may load the page but fail when starting the webcam.
-
